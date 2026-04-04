@@ -14,9 +14,7 @@
     "announcement_bar": {
       "type": "announcement-bar",
       "settings": {
-        "left_text": "Free shipping over €75",
-        "center_text": "New performance drop live now",
-        "right_text": "Easy returns",
+        "center_text": "Free shipping over €75",
         "bg_color": "#111111",
         "text_color": "#ffffff"
       }

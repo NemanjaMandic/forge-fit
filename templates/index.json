@@ -12,11 +12,11 @@
     "hero": {
       "type": "hero-campaign",
       "settings": {
-        "eyebrow": "New drop",
-        "heading": "BUILT TO TRAIN",
-        "text": "<p>Bold performancewear theme for modern Shopify fitness brands.</p>",
+        "eyebrow": "New season",
+        "heading": "Engineered for movement",
+        "text": "<p>Clean, technical essentials designed for training, recovery, and everyday performance.</p>",
         "content_alignment": "left",
-        "overlay_opacity": 30,
+        "overlay_opacity": 20,
         "button_1_label": "Shop men",
         "button_2_label": "Shop women"
       }
@@ -27,19 +27,19 @@
         "tile_1": {
           "type": "tile",
           "settings": {
-            "title": "Training"
+            "title": "Men"
           }
         },
         "tile_2": {
           "type": "tile",
           "settings": {
-            "title": "Running"
+            "title": "Women"
           }
         },
         "tile_3": {
           "type": "tile",
           "settings": {
-            "title": "Shorts"
+            "title": "Training"
           }
         },
         "tile_4": {
